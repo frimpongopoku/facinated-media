@@ -1,0 +1,72 @@
+{
+  "1-mon-brida/tiktok": {
+    "id": "6b166b5fa5bed0ae3e515c24",
+    "dueAt": "2026-12-07T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "1-mon-brida/instagram": {
+    "id": "6b166b61171fd13e2f7daaa6",
+    "dueAt": "2026-12-07T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "2-tue-new-in-him/tiktok": {
+    "id": "6b166b63a5bed0ae3e515d0f",
+    "dueAt": "2026-12-08T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "2-tue-new-in-him/instagram": {
+    "id": "6b166b64a5bed0ae3e515d66",
+    "dueAt": "2026-12-08T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "3-wed-poll-wedding/tiktok": {
+    "id": "6b166b6685735df213aafa96",
+    "dueAt": "2026-12-09T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "3-wed-poll-wedding/instagram": {
+    "id": "6b166b67171fd13e2f7dac10",
+    "dueAt": "2026-12-09T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "4-thu-christmas-ready/tiktok": {
+    "id": "6b166b69171fd13e2f7dacd4",
+    "dueAt": "2026-12-10T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "4-thu-christmas-ready/instagram": {
+    "id": "6b166b6bd51de05ba668df43",
+    "dueAt": "2026-12-10T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "5-fri-face-nets/tiktok": {
+    "id": "6b166b6da5bed0ae3e515fc6",
+    "dueAt": "2026-12-11T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "5-fri-face-nets/instagram": {
+    "id": "6b166b6ed51de05ba668e098",
+    "dueAt": "2026-12-11T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "6-sat-his-and-hers/tiktok": {
+    "id": "6b166b70a5bed0ae3e516420",
+    "dueAt": "2026-12-12T10:00:00.000Z",
+    "status": "scheduled"
+  },
+  "6-sat-his-and-hers/instagram": {
+    "id": "6b166b71171fd13e2f7daf7f",
+    "dueAt": "2026-12-12T10:00:00.000Z",
+    "status": "scheduled"
+  },
+  "7-sun-120/tiktok": {
+    "id": "6b166b73171fd13e2f7daffa",
+    "dueAt": "2026-12-13T14:00:00.000Z",
+    "status": "scheduled"
+  },
+  "7-sun-120/instagram": {
+    "id": "6b166b7566486dea50b6739b",
+    "dueAt": "2026-12-13T14:00:00.000Z",
+    "status": "scheduled"
+  }
+}
