@@ -288,42 +288,6 @@
     ]
   },
   {
-    "slug": "cmw3rmv8p03aq2jla1abufq88",
-    "name": "Zebra Heel",
-    "description": "",
-    "price": 250,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmw3rmv8p03aq2jla1abufq88",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/6947260e-8269-4c0a-8b16-299049c9e0e5/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmw3rmv8p03aq2jla1abufq88-0.webp"
-    ],
-    "collections": [
-      "bronya-girlies"
-    ]
-  },
-  {
-    "slug": "cmw3rmvkj03as2jla5s1pg7ps",
-    "name": "Porsche Shiny Heel",
-    "description": "",
-    "price": 250,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmw3rmvkj03as2jla5s1pg7ps",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/09151a17-dbb0-4781-845a-1f5e2d47bc7b/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmw3rmvkj03as2jla5s1pg7ps-0.webp"
-    ],
-    "collections": [
-      "bronya-girlies"
-    ]
-  },
-  {
     "slug": "cmw3rmvvf03au2jlakmtfoopi",
     "name": "Half Cut Heel",
     "description": "",
@@ -336,24 +300,6 @@
     ],
     "local_images": [
       "assets/products/cmw3rmvvf03au2jlakmtfoopi-0.webp"
-    ],
-    "collections": [
-      "bronya-girlies"
-    ]
-  },
-  {
-    "slug": "cmw3rmw6003aw2jlalxlt9cb4",
-    "name": "Sunsum",
-    "description": "",
-    "price": 250,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmw3rmw6003aw2jlalxlt9cb4",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/9746727d-ea2b-49e7-88dc-dc0885f73173/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmw3rmw6003aw2jlalxlt9cb4-0.webp"
     ],
     "collections": [
       "bronya-girlies"
@@ -486,24 +432,6 @@
     ]
   },
   {
-    "slug": "cmw3rtmsw03br2jla4ozug2a0",
-    "name": "Office Black",
-    "description": "",
-    "price": 250,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmw3rtmsw03br2jla4ozug2a0",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/media/e00ce997-900e-4b97-918a-fd689ff50e27/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmw3rtmsw03br2jla4ozug2a0-0.webp"
-    ],
-    "collections": [
-      "bronya-girlies"
-    ]
-  },
-  {
     "slug": "cmw3rtn3q03bs2jla0rdy9ln8",
     "name": "Perfect Shine",
     "description": "",
@@ -618,80 +546,6 @@
     "local_images": [
       "assets/products/cmw3rtoqm03bx2jlawfm3xuru-0.webp",
       "assets/products/cmw3rtoqm03bx2jlawfm3xuru-1.webp"
-    ],
-    "collections": [
-      "bronya-girlies"
-    ]
-  },
-  {
-    "slug": "cmw3rtp0k03by2jlajv0ildqo",
-    "name": "Glossy Heel",
-    "description": "",
-    "price": 250,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmw3rtp0k03by2jlajv0ildqo",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/media/4681120a-49b2-415c-9cdd-5e006e3dc34d/original.webp",
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/media/86a2c5b4-5825-46b8-abc1-06f82e96967a/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmw3rtp0k03by2jlajv0ildqo-0.webp",
-      "assets/products/cmw3rtp0k03by2jlajv0ildqo-1.webp"
-    ],
-    "collections": [
-      "bronya-girlies"
-    ]
-  },
-  {
-    "slug": "cmw3rtpbh03bz2jlae6h4nieg",
-    "name": "Cream Kackers",
-    "description": "",
-    "price": 250,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmw3rtpbh03bz2jlae6h4nieg",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/media/c774b987-95c9-4edf-9e05-4660c97b5828/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmw3rtpbh03bz2jlae6h4nieg-0.webp"
-    ],
-    "collections": [
-      "bronya-girlies"
-    ]
-  },
-  {
-    "slug": "cmw3rtpld03c02jlazqi9fd7w",
-    "name": "Feudal Heel",
-    "description": "",
-    "price": 250,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmw3rtpld03c02jlazqi9fd7w",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/media/4f72b6db-0993-4868-a0f7-bafa81efe339/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmw3rtpld03c02jlazqi9fd7w-0.webp"
-    ],
-    "collections": [
-      "bronya-girlies"
-    ]
-  },
-  {
-    "slug": "cmw3rtpyx03c12jlay09xozfc",
-    "name": "Gladis Bossom",
-    "description": "",
-    "price": 250,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmw3rtpyx03c12jlay09xozfc",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/media/71345be5-ce78-435a-807d-aa6d6b1993fa/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmw3rtpyx03c12jlay09xozfc-0.webp"
     ],
     "collections": [
       "bronya-girlies"
@@ -976,24 +830,6 @@
     ]
   },
   {
-    "slug": "cmwbyihxi01ga2joltvj2s7oa",
-    "name": "Item #39",
-    "description": "",
-    "price": 80,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmwbyihxi01ga2joltvj2s7oa",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/f856f875-7dfc-4fff-87dc-0fdb70b06798/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmwbyihxi01ga2joltvj2s7oa-0.webp"
-    ],
-    "collections": [
-      "dzaddy-s-picks"
-    ]
-  },
-  {
     "slug": "cmwbyii7y01gc2jolefw85dhi",
     "name": "Item #40",
     "description": "",
@@ -1084,24 +920,6 @@
     ]
   },
   {
-    "slug": "cmwbyijwt01gm2jolkf7ldt57",
-    "name": "Item #45",
-    "description": "",
-    "price": 80,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmwbyijwt01gm2jolkf7ldt57",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/f20249ce-8a30-499a-bf50-901ce5df4531/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmwbyijwt01gm2jolkf7ldt57-0.webp"
-    ],
-    "collections": [
-      "dzaddy-s-picks"
-    ]
-  },
-  {
     "slug": "cmwbyik8x01go2jol3vg8arxw",
     "name": "Item #46",
     "description": "",
@@ -1166,24 +984,6 @@
     ],
     "local_images": [
       "assets/products/cmwbyilcz01gu2jol93hu7pcx-0.webp"
-    ],
-    "collections": [
-      "dzaddy-s-picks"
-    ]
-  },
-  {
-    "slug": "cmwbyiln501gw2jol8bivfkp1",
-    "name": "Item #50",
-    "description": "",
-    "price": 80,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmwbyiln501gw2jol8bivfkp1",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/94e56fb5-c807-4bbf-a37d-f95c92948d66/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmwbyiln501gw2jol8bivfkp1-0.webp"
     ],
     "collections": [
       "dzaddy-s-picks"
@@ -1256,24 +1056,6 @@
     ],
     "local_images": [
       "assets/products/cmwbyimwk01h42jola1zm4zcc-0.webp"
-    ],
-    "collections": [
-      "dzaddy-s-picks"
-    ]
-  },
-  {
-    "slug": "cmwbyin7901h62jolxsaaheuk",
-    "name": "Item #55",
-    "description": "",
-    "price": 80,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmwbyin7901h62jolxsaaheuk",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/8b9268ac-19ab-4814-9a8f-976874385f16/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmwbyin7901h62jolxsaaheuk-0.webp"
     ],
     "collections": [
       "dzaddy-s-picks"
@@ -1382,24 +1164,6 @@
     ],
     "local_images": [
       "assets/products/cmwbyip4j01j82jolgi3lpq54-0.webp"
-    ],
-    "collections": [
-      "dzaddy-s-picks"
-    ]
-  },
-  {
-    "slug": "cmwbyipew01ja2jolphwrnn8i",
-    "name": "Item #62",
-    "description": "",
-    "price": 80,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmwbyipew01ja2jolphwrnn8i",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/40183452-5b98-4ffd-92fb-38f56df77dee/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmwbyipew01ja2jolphwrnn8i-0.webp"
     ],
     "collections": [
       "dzaddy-s-picks"
@@ -1728,24 +1492,6 @@
     ]
   },
   {
-    "slug": "cmwbyivdm01kc2jolm8a6f9zr",
-    "name": "Item #81",
-    "description": "",
-    "price": 79,
-    "currency": "GHS",
-    "availability": "InStock",
-    "url": "https://facinated.com/products/cmwbyivdm01kc2jolm8a6f9zr",
-    "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/11cbaf6c-76cb-4e46-9cef-be23686930ce/original.webp"
-    ],
-    "local_images": [
-      "assets/products/cmwbyivdm01kc2jolm8a6f9zr-0.webp"
-    ],
-    "collections": [
-      "dzaddy-s-picks"
-    ]
-  },
-  {
     "slug": "cmwbyivoq01ke2jolnc00fl17",
     "name": "Item #82",
     "description": "",
@@ -1926,22 +1672,1316 @@
     ]
   },
   {
-    "slug": "cmwbyiysw01ky2jolwujir7t2",
-    "name": "Item #92",
+    "slug": "cmx05d0fecn392jo70ry32cks",
+    "name": "Pouch bag",
     "description": "",
-    "price": 70,
+    "price": 35,
     "currency": "GHS",
     "availability": "InStock",
-    "url": "https://facinated.com/products/cmwbyiysw01ky2jolwujir7t2",
+    "url": "https://facinated.com/products/cmx05d0fecn392jo70ry32cks",
     "images": [
-      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/a864eb28-8d61-4894-a5c9-a95175db246f/original.webp"
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/ff260cf2-0295-4368-988e-2a1f29dd8719/original.webp"
     ],
     "local_images": [
-      "assets/products/cmwbyiysw01ky2jolwujir7t2-0.webp"
+      "assets/products/cmx05d0fecn392jo70ry32cks-0.webp"
     ],
-    "collections": [
-      "dzaddy-s-picks"
-    ]
+    "collections": []
+  },
+  {
+    "slug": "cmx05d0r8cn3b2jo7f7eo587m",
+    "name": "Pourch bag",
+    "description": "",
+    "price": 35,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d0r8cn3b2jo7f7eo587m",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/8f31c8f5-778b-47f4-86c0-3232bacc87bc/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d0r8cn3b2jo7f7eo587m-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d120cn3d2jo7t88nnty1",
+    "name": "Pouch bag",
+    "description": "",
+    "price": 35,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d120cn3d2jo7t88nnty1",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/d5e71031-8cf8-4095-823f-5bd1161c71f9/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d120cn3d2jo7t88nnty1-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d1cncn3f2jo77p35b6it",
+    "name": "Pouch bag",
+    "description": "",
+    "price": 35,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d1cncn3f2jo77p35b6it",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/f9e7255c-ba63-4ab0-bc59-6a0612951b61/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d1cncn3f2jo77p35b6it-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d1nqcn3h2jo7im1mjsj9",
+    "name": "Cute bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d1nqcn3h2jo7im1mjsj9",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/8dd7509d-88e7-43f9-b6d3-422ce5254bd4/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d1nqcn3h2jo7im1mjsj9-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d1yicn3j2jo7iw0ejqj2",
+    "name": "Cute bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d1yicn3j2jo7iw0ejqj2",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/65c72f9e-7191-47a8-93ee-b7780fa762ec/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d1yicn3j2jo7iw0ejqj2-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d2adcn3l2jo7bs46dchp",
+    "name": "Cute bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d2adcn3l2jo7bs46dchp",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/034005b7-0748-4081-934a-27bc47f6d390/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d2adcn3l2jo7bs46dchp-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d2ktcn3n2jo7f5y0f1vr",
+    "name": "Cute bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d2ktcn3n2jo7f5y0f1vr",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/2dad2e04-079e-49fb-9081-04b398bf73ec/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d2ktcn3n2jo7f5y0f1vr-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d2vncn3p2jo7skchr0lg",
+    "name": "Cute bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d2vncn3p2jo7skchr0lg",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/03dd0ac1-ac1a-425d-9ff6-71f63c9cd6aa/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d2vncn3p2jo7skchr0lg-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d3hkcn3t2jo72akeejkh",
+    "name": "Cute bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d3hkcn3t2jo72akeejkh",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/9c0713b8-eea7-4a9c-8440-0e695de68207/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d3hkcn3t2jo72akeejkh-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d3shcn3v2jo7fkjc6dmx",
+    "name": "Bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d3shcn3v2jo7fkjc6dmx",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/7d89923b-5cc3-46f0-a606-5836141a9399/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d3shcn3v2jo7fkjc6dmx-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d4dfcn3z2jo7bp7sk4rm",
+    "name": "Bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d4dfcn3z2jo7bp7sk4rm",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/63a51cea-21ee-455d-9646-016c0aa1f2b5/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d4dfcn3z2jo7bp7sk4rm-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d4qpcn412jo7lhahhcke",
+    "name": "Bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d4qpcn412jo7lhahhcke",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/4228a458-5941-42d9-919a-ff54e12fae29/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d4qpcn412jo7lhahhcke-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d516cn432jo79gfr0r3g",
+    "name": "Bag",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d516cn432jo79gfr0r3g",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/ea09173c-96a4-4bd5-89b6-7ddfafd0c033/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d516cn432jo79gfr0r3g-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d5mscn472jo71yiql20z",
+    "name": "Bag",
+    "description": "",
+    "price": 85,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d5mscn472jo71yiql20z",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/0adefbca-fbf7-4883-88fd-c5bb7222e06f/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d5mscn472jo71yiql20z-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d5xbcn492jo7me1jr907",
+    "name": "Bag",
+    "description": "",
+    "price": 85,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d5xbcn492jo7me1jr907",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/cba33612-0d02-4734-986d-7ecd24afc2ed/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d5xbcn492jo7me1jr907-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d68lcn4b2jo78h6lfof5",
+    "name": "Bag",
+    "description": "",
+    "price": 85,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d68lcn4b2jo78h6lfof5",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/c3d459dc-a80b-4dbd-ad35-f00912e8902a/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d68lcn4b2jo78h6lfof5-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d6jicn4d2jo7lrkio3qz",
+    "name": "Bag",
+    "description": "",
+    "price": 85,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d6jicn4d2jo7lrkio3qz",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/b6868be5-8728-43c5-9cda-2325e719a2c4/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d6jicn4d2jo7lrkio3qz-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d6u4cn4f2jo76oeevob9",
+    "name": "Bag",
+    "description": "",
+    "price": 150,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d6u4cn4f2jo76oeevob9",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/05f9ec19-b236-4541-9f11-1695392a4428/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d6u4cn4f2jo76oeevob9-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d755cn4h2jo75f4y8m5b",
+    "name": "Bag",
+    "description": "",
+    "price": 150,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d755cn4h2jo75f4y8m5b",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/c3d92896-fd22-40e5-aefe-67aeb2421675/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d755cn4h2jo75f4y8m5b-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d84jcn4n2jo7439pcvjb",
+    "name": "Bag",
+    "description": "",
+    "price": 160,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d84jcn4n2jo7439pcvjb",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/6cd5b8f0-bb55-4e16-bc2d-3692f3c7eedf/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d84jcn4n2jo7439pcvjb-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d8fkcn4p2jo7t3h8wd2f",
+    "name": "Bag",
+    "description": "",
+    "price": 160,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d8fkcn4p2jo7t3h8wd2f",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/4ca8d917-fd59-4357-a195-574282bf55cd/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d8fkcn4p2jo7t3h8wd2f-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d8q6cn4r2jo789yhi7ap",
+    "name": "Bag",
+    "description": "",
+    "price": 250,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d8q6cn4r2jo789yhi7ap",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/8cd335c7-8652-4449-9704-2aa72c6b9486/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d8q6cn4r2jo789yhi7ap-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d91ecn4t2jo7i0ktxjsd",
+    "name": "Bag",
+    "description": "",
+    "price": 250,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d91ecn4t2jo7i0ktxjsd",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/d19d1964-1d77-4fa0-ade6-b589165da3d9/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d91ecn4t2jo7i0ktxjsd-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d9c0cn4v2jo78v8mbbgc",
+    "name": "Bag",
+    "description": "",
+    "price": 250,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d9c0cn4v2jo78v8mbbgc",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/e13638c7-eaeb-4df4-aaf9-debd14931134/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d9c0cn4v2jo78v8mbbgc-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d9mrcn4x2jo7ucz29hw2",
+    "name": "Bag",
+    "description": "",
+    "price": 120,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d9mrcn4x2jo7ucz29hw2",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/dfe15155-4200-480b-832d-2a669ad3e204/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d9mrcn4x2jo7ucz29hw2-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05d9xjcn4z2jo7v98xmenx",
+    "name": "Bag",
+    "description": "",
+    "price": 120,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05d9xjcn4z2jo7v98xmenx",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/8cc4a8a2-75ed-4823-ac16-a4b9caa46b40/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05d9xjcn4z2jo7v98xmenx-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05da8acn512jo72iiuc9fo",
+    "name": "Bag",
+    "description": "",
+    "price": 120,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05da8acn512jo72iiuc9fo",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/d9c3e61c-ccc1-4545-bc38-5d617dcf6bc9/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05da8acn512jo72iiuc9fo-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dajacn532jo7zmh9w30v",
+    "name": "Bag",
+    "description": "",
+    "price": 120,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dajacn532jo7zmh9w30v",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/9da60f3e-3a55-49a9-abc8-56a6d93ef5ba/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dajacn532jo7zmh9w30v-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dbffcn592jo7j43ecne8",
+    "name": "Bag",
+    "description": "",
+    "price": 120,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dbffcn592jo7j43ecne8",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/ddc741e2-f475-4bf8-9d7b-7dd8ae831643/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dbffcn592jo7j43ecne8-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dbq9cn5b2jo7oycp1pcs",
+    "name": "Bag",
+    "description": "",
+    "price": 120,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dbq9cn5b2jo7oycp1pcs",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/eb6f3164-1231-46ea-8947-d4c22b6cf9ed/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dbq9cn5b2jo7oycp1pcs-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dc19cn5d2jo7f6qgjpqw",
+    "name": "Bag",
+    "description": "",
+    "price": 120,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dc19cn5d2jo7f6qgjpqw",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/ce22089a-4ebc-4da3-886a-202b1d5d3cc3/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dc19cn5d2jo7f6qgjpqw-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dcc4cn5f2jo7h02vlc0l",
+    "name": "Bag",
+    "description": "",
+    "price": 120,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dcc4cn5f2jo7h02vlc0l",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/6012f7f2-8eb3-4847-bd8f-74c889c0845a/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dcc4cn5f2jo7h02vlc0l-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dcn9cn5h2jo7i95nsgrk",
+    "name": "Bag",
+    "description": "",
+    "price": 180,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dcn9cn5h2jo7i95nsgrk",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/a9515557-8de9-40a1-a71d-4cde5f51bfb0/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dcn9cn5h2jo7i95nsgrk-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dcyhcn5j2jo7c99frqf9",
+    "name": "Bag",
+    "description": "",
+    "price": 180,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dcyhcn5j2jo7c99frqf9",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/88720762-a74e-49af-a41e-d4dcf0d77e98/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dcyhcn5j2jo7c99frqf9-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05ddb1cn5l2jo78iac0suz",
+    "name": "Bag",
+    "description": "",
+    "price": 180,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05ddb1cn5l2jo78iac0suz",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/be4e64d0-1ca2-4e4a-8062-ce7a2390fba3/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05ddb1cn5l2jo78iac0suz-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05ddxccn5p2jo747sq58t8",
+    "name": "Bag",
+    "description": "",
+    "price": 250,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05ddxccn5p2jo747sq58t8",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/e1888d1a-e0f7-4a8e-b22f-253b51cd3445/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05ddxccn5p2jo747sq58t8-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05de8kcn5r2jo7dn1ehlz8",
+    "name": "Bag",
+    "description": "",
+    "price": 250,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05de8kcn5r2jo7dn1ehlz8",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/c8752740-5731-4c21-abe6-ce70666182dd/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05de8kcn5r2jo7dn1ehlz8-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dejucn5t2jo7kb8p7rvn",
+    "name": "Bag",
+    "description": "",
+    "price": 250,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dejucn5t2jo7kb8p7rvn",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/e6b61dba-c587-42c6-8e1e-3ae7704a9ad0/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dejucn5t2jo7kb8p7rvn-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05deuzcn5v2jo7jbpiocx6",
+    "name": "Bag",
+    "description": "",
+    "price": 150,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05deuzcn5v2jo7jbpiocx6",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/5936f05b-c163-41e2-93a5-1c6159850b0e/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05deuzcn5v2jo7jbpiocx6-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dftscn612jo7qbai9awh",
+    "name": "Bag",
+    "description": "",
+    "price": 150,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dftscn612jo7qbai9awh",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/e7d271ae-f308-4139-bee6-632e442153c0/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dftscn612jo7qbai9awh-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dgfgcn652jo7tewi8g32",
+    "name": "Coach bag",
+    "description": "",
+    "price": 220,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dgfgcn652jo7tewi8g32",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/15db401d-49f9-4ebb-a823-31671cf030a4/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dgfgcn652jo7tewi8g32-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dgptcn672jo7t4467sz3",
+    "name": "Coach bag",
+    "description": "",
+    "price": 220,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dgptcn672jo7t4467sz3",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/79fcb557-5bf2-44b2-a021-d4264a948341/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dgptcn672jo7t4467sz3-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dh02cn692jo7jsu7mnc6",
+    "name": "Coach bag",
+    "description": "",
+    "price": 220,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dh02cn692jo7jsu7mnc6",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/c89a8dbb-41ff-4228-bb93-8dc052419935/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dh02cn692jo7jsu7mnc6-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dhaxcn6b2jo7v46tiqdt",
+    "name": "Cap",
+    "description": "",
+    "price": 35,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dhaxcn6b2jo7v46tiqdt",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/e64ffc24-b86e-4d64-ae3f-c34c09120b03/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dhaxcn6b2jo7v46tiqdt-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dhlfcn6d2jo7ak2a1s45",
+    "name": "Cap",
+    "description": "",
+    "price": 35,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dhlfcn6d2jo7ak2a1s45",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/004e3451-bc3c-4b64-a16c-e74d78975eac/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dhlfcn6d2jo7ak2a1s45-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dhvrcn6f2jo78j2ug5l9",
+    "name": "Cap",
+    "description": "",
+    "price": 35,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dhvrcn6f2jo78j2ug5l9",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/60620e33-966d-490a-af44-dd72e05f5753/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dhvrcn6f2jo78j2ug5l9-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05di6ccn6h2jo71e93no1g",
+    "name": "Cap",
+    "description": "",
+    "price": 35,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05di6ccn6h2jo71e93no1g",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/9313b10b-dd22-409f-86a9-cb3c02a38ee6/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05di6ccn6h2jo71e93no1g-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05disbcn6l2jo71rt497ys",
+    "name": "Cap",
+    "description": "",
+    "price": 35,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05disbcn6l2jo71rt497ys",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/b2b34593-8e2b-4c08-9075-ca6d6d3c7f79/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05disbcn6l2jo71rt497ys-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05djf9cn6p2jo76q39ggrp",
+    "name": "Baseball cap",
+    "description": "",
+    "price": 60,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05djf9cn6p2jo76q39ggrp",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/21f1dd86-bffa-4f0c-9799-2ffc050ac6e5/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05djf9cn6p2jo76q39ggrp-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05djpqcn6r2jo7uemp6smm",
+    "name": "Baseball cap",
+    "description": "",
+    "price": 60,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05djpqcn6r2jo7uemp6smm",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/3cdc03ea-0409-42b7-a472-5e5d07dcff82/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05djpqcn6r2jo7uemp6smm-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dk2pcn6t2jo7kpaub0jj",
+    "name": "Baseball cap",
+    "description": "",
+    "price": 60,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dk2pcn6t2jo7kpaub0jj",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/95699887-70a0-4583-af23-797944adc08e/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dk2pcn6t2jo7kpaub0jj-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dkd2cn6v2jo7izwdcn9e",
+    "name": "Item #158",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dkd2cn6v2jo7izwdcn9e",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/94601597-9608-4461-8fd2-f356ddf131af/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dkd2cn6v2jo7izwdcn9e-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dknecn6x2jo77tfrfcxt",
+    "name": "Item #159",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dknecn6x2jo77tfrfcxt",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/7343d39d-c71f-45d9-9c5e-de6f242d0697/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dknecn6x2jo77tfrfcxt-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dkxtcn6z2jo7kgr480rp",
+    "name": "Item #160",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dkxtcn6z2jo7kgr480rp",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/baa5c628-dfca-4357-8d88-293e55430e48/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dkxtcn6z2jo7kgr480rp-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dl90cn712jo7i1zq0egf",
+    "name": "Item #161",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dl90cn712jo7i1zq0egf",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/e8d295ef-846c-4e43-9c5c-63e88b754197/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dl90cn712jo7i1zq0egf-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dljfcn732jo7ghx3z2vr",
+    "name": "Item #162",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dljfcn732jo7ghx3z2vr",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/d5cec4ae-e92e-4209-914d-35ca643fe2b9/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dljfcn732jo7ghx3z2vr-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dlu5cn752jo7xcufdab8",
+    "name": "Item #163",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dlu5cn752jo7xcufdab8",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/25c78e91-9edf-4136-9130-9cd577d30b81/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dlu5cn752jo7xcufdab8-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dm5vcn772jo7d9ql2rai",
+    "name": "Item #164",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dm5vcn772jo7d9ql2rai",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/10617541-d211-4ae2-a728-044e31c8ad3b/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dm5vcn772jo7d9ql2rai-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dmgfcn792jo7aphwry1j",
+    "name": "Item #165",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dmgfcn792jo7aphwry1j",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/93a84dde-9a52-4e7e-bd9d-822594128e78/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dmgfcn792jo7aphwry1j-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dmqrcn7b2jo704orhhvw",
+    "name": "Item #166",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dmqrcn7b2jo704orhhvw",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/0c6bdfd2-c2ff-4b4f-a20c-3dd3766acb1d/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dmqrcn7b2jo704orhhvw-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dn1bcn7d2jo7lnfbgs28",
+    "name": "Item #167",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dn1bcn7d2jo7lnfbgs28",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/c2d33fea-a398-4472-b43b-73583d51a2d0/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dn1bcn7d2jo7lnfbgs28-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dnc5cn7f2jo7xltevey1",
+    "name": "Item #168",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dnc5cn7f2jo7xltevey1",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/9eed1b20-20c7-47e6-9bdf-26ef31f83a62/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dnc5cn7f2jo7xltevey1-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dno5cn7h2jo7pw6kkq0b",
+    "name": "Item #169",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dno5cn7h2jo7pw6kkq0b",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/45917d8a-cefe-435d-b851-b756acf730fe/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dno5cn7h2jo7pw6kkq0b-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dnyucn7j2jo7nvrezrte",
+    "name": "Item #170",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dnyucn7j2jo7nvrezrte",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/1e798aa5-501e-4fe6-b10a-143d723c08e9/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dnyucn7j2jo7nvrezrte-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05do9ccn7l2jo74k8j6soe",
+    "name": "Item #171",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05do9ccn7l2jo74k8j6soe",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/cd20f53e-4771-4f08-aa80-bda397b4c23a/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05do9ccn7l2jo74k8j6soe-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dojpcn7n2jo7rm8ndixt",
+    "name": "Item #172",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dojpcn7n2jo7rm8ndixt",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/5da1b7ae-b85d-4546-81c5-79cf576749d5/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dojpcn7n2jo7rm8ndixt-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dotvcn7p2jo78vw28vq0",
+    "name": "Item #173",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dotvcn7p2jo78vw28vq0",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/09ed919a-9052-499b-a1e6-d8c94594a66f/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dotvcn7p2jo78vw28vq0-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dp4icn7r2jo7slxwudiu",
+    "name": "Item #174",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dp4icn7r2jo7slxwudiu",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/966a7e66-9652-433c-aa11-8ede7cb9f45d/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dp4icn7r2jo7slxwudiu-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dpj3cn7t2jo7o1zcww8q",
+    "name": "Item #175",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dpj3cn7t2jo7o1zcww8q",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/6cba421f-63d2-4952-a5b4-15d70a9131e0/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dpj3cn7t2jo7o1zcww8q-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dpticn7v2jo754s61ujd",
+    "name": "Item #176",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dpticn7v2jo754s61ujd",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/92539769-0b1f-4e4c-a0a1-5831bcf82a05/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dpticn7v2jo754s61ujd-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dq4kcn7x2jo7k597d79j",
+    "name": "Item #177",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dq4kcn7x2jo7k597d79j",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/869fe5dd-abec-4259-9939-72ebce5415f2/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dq4kcn7x2jo7k597d79j-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dqfacn7z2jo7wqryn742",
+    "name": "Item #178",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dqfacn7z2jo7wqryn742",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/614813d1-6d07-43ee-afab-624a9c997b1f/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dqfacn7z2jo7wqryn742-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dqqlcn812jo73uc5p94f",
+    "name": "Item #179",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dqqlcn812jo73uc5p94f",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/89497dbe-abf8-4dc2-9fe2-30ca25ac6dfb/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dqqlcn812jo73uc5p94f-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dr0zcn832jo7bdasutbs",
+    "name": "Item #180",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dr0zcn832jo7bdasutbs",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/c1af39cc-0ada-4814-89b5-743cb96b7461/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dr0zcn832jo7bdasutbs-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05drb9cn852jo7037f1acm",
+    "name": "Item #181",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05drb9cn852jo7037f1acm",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/ae591341-9749-4ac9-9881-b0fcfbfab2ee/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05drb9cn852jo7037f1acm-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05drm3cn872jo7485ld1ch",
+    "name": "Item #182",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05drm3cn872jo7485ld1ch",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/61d6d806-8c5d-4a0d-8576-9811043aecef/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05drm3cn872jo7485ld1ch-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05drwxcn892jo7lx5htq7s",
+    "name": "Item #183",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05drwxcn892jo7lx5htq7s",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/b20c1d21-d8d6-4f98-9554-913f401fbd1f/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05drwxcn892jo7lx5htq7s-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05ds7ncn8b2jo72t34npua",
+    "name": "Item #184",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05ds7ncn8b2jo72t34npua",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/1a63bfed-dc73-413b-ae63-60a6a262e7b3/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05ds7ncn8b2jo72t34npua-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dsi6cn8d2jo7z5x6lc1i",
+    "name": "Item #185",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dsi6cn8d2jo7z5x6lc1i",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/464f86f3-9a66-4254-902e-f44ed2ecaf7f/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dsi6cn8d2jo7z5x6lc1i-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dsu4cn8f2jo7azgpqz8b",
+    "name": "Item #186",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dsu4cn8f2jo7azgpqz8b",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/e12b3623-ac04-44ce-a346-463f8b14d15b/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dsu4cn8f2jo7azgpqz8b-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "cmx05dt4vcn8h2jo7jiu5mkot",
+    "name": "Item #187",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/cmx05dt4vcn8h2jo7jiu5mkot",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmttv8fv600052jmvpqfa9scg/drops/4578f55e-32c4-462a-8413-4b2190cfe87c/original.webp"
+    ],
+    "local_images": [
+      "assets/products/cmx05dt4vcn8h2jo7jiu5mkot-0.webp"
+    ],
+    "collections": []
   },
   {
     "slug": "copper-loop-fascinator",
