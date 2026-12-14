@@ -1,0 +1,72 @@
+{
+  "1-mon-christmas-ready/tiktok": {
+    "id": "6b1fa5fd409ff95798befb14",
+    "dueAt": "2026-12-14T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "1-mon-christmas-ready/instagram": {
+    "id": "6b1fa5ffbee0e9daae301aa4",
+    "dueAt": "2026-12-14T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "2-tue-new-in-him/tiktok": {
+    "id": "6b1fa6015764005428cb7eda",
+    "dueAt": "2026-12-15T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "2-tue-new-in-him/instagram": {
+    "id": "6b1fa6035f81751efe5a112c",
+    "dueAt": "2026-12-15T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "3-wed-feather/tiktok": {
+    "id": "6b1fa604409ff95798befd14",
+    "dueAt": "2026-12-16T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "3-wed-feather/instagram": {
+    "id": "6b1fa605bee0e9daae301dd3",
+    "dueAt": "2026-12-16T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "4-thu-headbands-extras/tiktok": {
+    "id": "6b1fa6075f81751efe5a1183",
+    "dueAt": "2026-12-17T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "4-thu-headbands-extras/instagram": {
+    "id": "6b1fa609409ff95798beffa0",
+    "dueAt": "2026-12-17T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "5-fri-poll-sunday/tiktok": {
+    "id": "6b1fa60a5764005428cb8744",
+    "dueAt": "2026-12-18T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "5-fri-poll-sunday/instagram": {
+    "id": "6b1fa60c5f81751efe5a14bc",
+    "dueAt": "2026-12-18T19:00:00.000Z",
+    "status": "scheduled"
+  },
+  "6-sat-any-colour/tiktok": {
+    "id": "6b1fa60d5f81751efe5a189d",
+    "dueAt": "2026-12-19T10:00:00.000Z",
+    "status": "scheduled"
+  },
+  "6-sat-any-colour/instagram": {
+    "id": "6b1fa60f5f81751efe5a1aef",
+    "dueAt": "2026-12-19T10:00:00.000Z",
+    "status": "scheduled"
+  },
+  "7-sun-his-and-hers/tiktok": {
+    "id": "6b1fa610bee0e9daae3020c1",
+    "dueAt": "2026-12-20T14:00:00.000Z",
+    "status": "scheduled"
+  },
+  "7-sun-his-and-hers/instagram": {
+    "id": "6b1fa6124e5641fbcc1347b1",
+    "dueAt": "2026-12-20T14:00:00.000Z",
+    "status": "scheduled"
+  }
+}
