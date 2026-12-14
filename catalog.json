@@ -3140,6 +3140,182 @@
     ]
   },
   {
+    "slug": "golden-girl",
+    "name": "Golden girl",
+    "description": "",
+    "price": 150,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/golden-girl",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/f617c4c0-6f8a-4485-a4a4-71c35946a0fc/original.webp"
+    ],
+    "local_images": [
+      "assets/products/golden-girl-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-45",
+    "name": "Item #45",
+    "description": "",
+    "price": 80,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-45",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/99a72ecd-699b-45e4-adf3-470adba4744d/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-45-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-46",
+    "name": "Item #46",
+    "description": "",
+    "price": 80,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-46",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/16d0d588-ce58-43cc-ab1f-7dd59f91d1be/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-46-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-47",
+    "name": "Item #47",
+    "description": "",
+    "price": 140,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-47",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/3125a83d-f1fc-4c52-bdeb-23af29c27783/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-47-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-48",
+    "name": "Item #48",
+    "description": "",
+    "price": 180,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-48",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/305474fb-7fc1-4ddf-9ede-8357eec076b7/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-48-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-51",
+    "name": "Item #51",
+    "description": "",
+    "price": 100,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-51",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/7ccd367c-b97a-4529-8d27-c23db4d6a339/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-51-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-52",
+    "name": "Item #52",
+    "description": "",
+    "price": 100,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-52",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/0d09e8a0-6b93-4187-9129-2827083ba8b5/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-52-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-53",
+    "name": "Item #53",
+    "description": "",
+    "price": 100,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-53",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/59cf24ad-2653-4e71-bc46-4d44969269e4/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-53-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-54",
+    "name": "Item #54",
+    "description": "",
+    "price": 60,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-54",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/dd5f35d6-4dfa-456a-9f77-8e3d1b19f601/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-54-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-55",
+    "name": "Item #55",
+    "description": "",
+    "price": 80,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-55",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/477e0795-0592-46d7-a455-5b5e8d062a92/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-55-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "item-56",
+    "name": "Item #56",
+    "description": "",
+    "price": 50,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/item-56",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/e43ac214-79a1-41e1-98c2-0a6fd17b3c82/original.webp"
+    ],
+    "local_images": [
+      "assets/products/item-56-0.webp"
+    ],
+    "collections": []
+  },
+  {
     "slug": "ivory-feathered-facinator",
     "name": "Ivory feathered facinator",
     "description": "",
@@ -3317,6 +3493,22 @@
     "collections": []
   },
   {
+    "slug": "red-christmas",
+    "name": "Red Christmas",
+    "description": "",
+    "price": 150,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/red-christmas",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/0d18a547-3a2b-4fed-b870-d3280b6e8ce5/original.webp"
+    ],
+    "local_images": [
+      "assets/products/red-christmas-0.webp"
+    ],
+    "collections": []
+  },
+  {
     "slug": "rising-scribble",
     "name": "Rising Scribble",
     "description": "All color combinations available, just let us know",
@@ -3329,6 +3521,22 @@
     ],
     "local_images": [
       "assets/products/rising-scribble-0.webp"
+    ],
+    "collections": []
+  },
+  {
+    "slug": "royal-lady",
+    "name": "Royal lady",
+    "description": "",
+    "price": 250,
+    "currency": "GHS",
+    "availability": "InStock",
+    "url": "https://facinated.com/products/royal-lady",
+    "images": [
+      "https://pub-dfcf75ee47cf4c2391bd37b96eb453dd.r2.dev/tenants/cmsx79vfd000027pg9a5v8svl/drops/2c244c47-0326-443e-8cf9-0918f03fd776/original.webp"
+    ],
+    "local_images": [
+      "assets/products/royal-lady-0.webp"
     ],
     "collections": []
   },
